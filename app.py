@@ -364,7 +364,9 @@ with gr.Blocks(title="OPTIGEN | Research Intelligence", theme=THEME, css=CSS) as
     gr.HTML('<div id="optigen-footer">OPTIGEN · OPTIMIZED GENERATIVE INTELLIGENCE<br><br>RESEARCH PROTOTYPE / QWEN 2.5 / NVIDIA TESLA T4<br><br>EFFICIENT GENERATIVE AI · PROBABILISTIC MACHINE LEARNING</div>')
 
 if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 10000))
+
     demo.launch(
         server_name="0.0.0.0",
-        server_port=int(os.environ.get("PORT", 10000)),
+        server_port=port
     )
