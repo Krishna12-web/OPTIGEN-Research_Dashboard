@@ -41,7 +41,7 @@ python app.py
 
 ## Optional reliability diagram data
 
-To render the reliability diagram using the recorded MMLU test logits, place these files in `data/`:
+The recorded MMLU test logits are stored in the repository root and are used to render the reliability diagram:
 
 - `optigen_mmlu_test.json`
 - `optigen_fp16_test_logits.npy`
